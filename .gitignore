@@ -1,0 +1,12 @@
+# Ignore everything by default
+*
+
+# Allow only these
+!.gitignore
+!requirements.txt
+!notebooks/
+!notebooks/**
+
+# Noise inside notebooks/
+notebooks/**/.ipynb_checkpoints/
+notebooks/**/__pycache__/
